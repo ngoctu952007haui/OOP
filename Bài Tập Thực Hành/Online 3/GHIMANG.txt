@@ -1,0 +1,3 @@
+0 2 8 4 6 9 1 
+Phan tu lon nhat trong mang la: 9
+Phan tu nho nhat trong mang la: 0
